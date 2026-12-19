@@ -1,0 +1,11 @@
+[project]
+name = "fastapi-redis-visits"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "redis>=5",
+    "Jinja2",
+    "python-multipart",
+]
